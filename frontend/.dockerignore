@@ -1,0 +1,5 @@
+node_modules
+build
+.env
+public/HealthSaathi_code.zip
+public/HealthSaathi_code.pdf

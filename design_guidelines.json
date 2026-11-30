@@ -1,0 +1,181 @@
+{
+  "project_name": "HealthSaathi",
+  "archetype": "Hybrid Healthcare Intelligence & Tactical Care (Fintech/Linear Dark + Apple Health Polish)",
+  "emotional_tone": "Deeply reassuring, life-critical reliability, warm Indian empathy, high-tech clarity without overwhelm",
+  "theme": {
+    "mode": "dark",
+    "background_base": "#080B12",
+    "background_secondary": "#0D1422",
+    "surface_elevated": "#141C2B",
+    "surface_card": "#192436",
+    "surface_card_border": "rgba(53, 214, 232, 0.15)",
+    "surface_card_hover_border": "rgba(53, 214, 232, 0.35)",
+    "palette": {
+      "primary_cyan": "#35D6E8",
+      "primary_cyan_glow": "rgba(53, 214, 232, 0.25)",
+      "soft_teal": "#36CFA7",
+      "soft_teal_glow": "rgba(54, 207, 167, 0.20)",
+      "text_primary": "#F4F7FC",
+      "text_secondary": "#98A6BA",
+      "text_muted": "#64748B",
+      "triage_emergency_red": "#FF4D5D",
+      "triage_urgent_orange": "#FF9F43",
+      "triage_routine_green": "#36C98F",
+      "triage_guidance_blue": "#38B6FF",
+      "gold_badge": "#FBBF24"
+    }
+  },
+  "typography": {
+    "headings_font": "Plus Jakarta Sans, sans-serif",
+    "body_font": "Inter, sans-serif",
+    "indic_accent_font": "Noto Sans Devanagari, sans-serif",
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+      "h3": "text-xl sm:text-2xl font-semibold tracking-normal",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed text-[#98A6BA]",
+      "body_large_elderly": "text-lg sm:text-xl leading-relaxed text-[#F4F7FC]",
+      "caption": "text-xs font-medium uppercase tracking-[0.15em] text-[#35D6E8]"
+    }
+  },
+  "spacing_and_layout": {
+    "touch_targets": "min-h-[52px] min-w-[52px] for elderly and voice-first actions, min-h-[64px] for primary voice mic",
+    "border_radius": "rounded-2xl (16px) to rounded-3xl (24px) with inner container nesting (12px)",
+    "paddings": "Containers must maintain p-5 sm:p-8 internal padding to eliminate text border collision",
+    "navigation_strategy": "Mobile bottom navigation bar (fixed z-40 bg-[#0D1422]/90 backdrop-blur-xl border-t border-[#192436]) + Desktop persistent collapsible sidebar with active glow indicators",
+    "grid_modes": {
+      "dashboard_bento": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6",
+      "landing_features": "grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8"
+    }
+  },
+  "image_urls": {
+    "hero_consultation": {
+      "url": "https://images.unsplash.com/photo-1758691461935-202e2ef6b69f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBkb2N0b3IlMjBjb25zdWx0YXRpb258ZW58MHx8fHwxNzk1OTY0NjAyfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Indian doctor consulting patient in clinic with stethoscope and clipboard",
+      "category": "Hero Section & Teleconsultation Feature Card"
+    },
+    "senior_doctor_portrait": {
+      "url": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBkb2N0b3IlMjBjb25zdWx0YXRpb258ZW58MHx8fHwxNzk1OTY0NjAyfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Professional physician in white coat and stethoscope smiling reassuringly",
+      "category": "Verified Doctor Network & Health Trust Section"
+    },
+    "prescription_meds": {
+      "url": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwzfHxtZWRpY2luZSUyMHByZXNjcmlwdGlvbiUyMGhlYWx0aHxlbnwwfHx8fDE3OTU5NjQ2MDJ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Medicine blister packs and prescription pills cleanly organized",
+      "category": "Prescription Scanner & Jan Aushadhi Generic Medicine Comparison"
+    },
+    "clinical_care": {
+      "url": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkb2N0b3IlMjBob3NwaXRhbCUyMGNhcmV8ZW58MHx8fHwxNzk1OTY0NjA2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Doctor hands holding red emergency stethoscope for hospital emergency routing",
+      "category": "Emergency 112 Interface & Government Hospital Directory"
+    }
+  },
+  "core_screens_and_components": [
+    {
+      "name": "LandingPage",
+      "route": "/",
+      "elements": [
+        "Fixed glass header with HealthSaathi bilingual badge, language toggle (Hindi/English/Tamil/Telugu/Bengali/Marathi), nav links, Emergency 112 quick pill, and 'Open Assistant' CTA",
+        "Hero section with headline 'Your Health. Your Language. Your Saathi.' + dynamic animated 3D AI glowing orb + live audio waveform simulation",
+        "Quick action trigger buttons: 'Talk to HealthSaathi (Bol kar batayein)', 'Check Symptoms', 'Scan Prescription', 'Explore Schemes'",
+        "Live interactive Voice Demo Simulator banner with simulated Hindi/Hinglish speech: 'Mujhe kal raat se tez bukhar aur gala kharab hai'",
+        "Multilingual feature marquee showcasing 12 Indian languages support",
+        "Interactive Government Schemes highlights (Ayushman Bharat PM-JAY, Pradhan Mantri Jan Aushadhi Pariyojana, ABHA ID creation)",
+        "Trust & Data Privacy card (ABDM compliant, on-device audio processing, 256-bit encryption)",
+        "Footer with quick access helpline numbers (112, 108, 1075 national COVID/health helpline)"
+      ]
+    },
+    {
+      "name": "DashboardView",
+      "route": "/dashboard",
+      "elements": [
+        "Elderly-friendly Greeting Banner with current language badge, user ABHA ID health status, and quick Audio Tip of the day",
+        "Primary Hero Voice Assistant Trigger Card with animated breathing cyan/teal mic button ('Tap to Speak / Bolne ke liye dabayein')",
+        "Symptom Checker Quick Launch tile with instant red-flag warning detector",
+        "Prescription Scanner tile with instant generic alternative indicator (save up to 80% on Jan Aushadhi)",
+        "Medication Reminder row with morning/afternoon/night pill schedule & one-click audio snooze",
+        "Nearest Empaneled Hospitals & Jan Aushadhi Kendra locator with distance in km & PM-JAY acceptance status",
+        "WhatsApp Sync Companion widget allowing one-tap activation to get reminders on WhatsApp",
+        "One-click Emergency SOS Floating Bar anchored at viewport bottom"
+      ]
+    },
+    {
+      "name": "ImmersiveVoiceAssistant",
+      "route": "/voice-assistant",
+      "elements": [
+        "Full-screen high-focus voice canvas with ambient dark obsidian background and centered pulsating multi-ring AI orb",
+        "Real-time state transitions: Idle -> Listening (reactive sound wave) -> Processing (teal spiral) -> Speaking (synchronized audio wave)",
+        "Multilingual speech recognition toggle: Hindi (हिंदी), Hinglish, Tamil (தமிழ்), Telugu (తెలుగు), Bengali (বাংলা), Marathi (मराठी), English",
+        "Live bilingual transcript display with large, clear elderly-friendly type and confidence indicator",
+        "Audio playback controls (Replay Audio, Speak Slower / Dheere bolein, Stop, Mute)",
+        "Fallback text input box with voice-to-text mic button and prompt suggestions ('Bukhar ke gharelu upay', 'Jan Aushadhi dukan kahan hai', 'Pet me tez dard')",
+        "Live conversation thread saving to local history"
+      ]
+    },
+    {
+      "name": "TriageResultModalOrPage",
+      "route": "/triage",
+      "elements": [
+        "Clinical classification banner with standard 4-tier triage: RED (Immediate Emergency - 112 trigger), ORANGE (Urgent Care within 24h), GREEN (Routine / Home Care), BLUE (Informational Guidance)",
+        "Vital checks breakdown: Oxygen saturation warning, temperature gauge, red-flag symptoms checklist",
+        "Actionable next steps: Doctor appointment booking, ambulance dispatch, nearest PHC/CHC locator, over-the-counter safe palliative measures",
+        "Downloadable or shareable Health Summary PDF/WhatsApp card"
+      ]
+    },
+    {
+      "name": "EmergencyInterface",
+      "route": "/emergency",
+      "elements": [
+        "High-contrast obsidian and tactical Emergency Red (#FF4D5D) theme with pulsating distress radar animation",
+        "Prominent direct call trigger: 'CALL 112 NATIONAL EMERGENCY' and 'CALL 108 AMBULANCE'",
+        "Auto GPS location detector showing current coordinates, landmark, and nearest government emergency trauma center",
+        "Emergency Health Passport display: Blood Group, Allergies, Chronic Conditions, Emergency Family Contact with 1-tap call",
+        "First-aid audio instructions for heart attack, snake bite, severe bleeding, and heat stroke in selected native language"
+      ]
+    },
+    {
+      "name": "PrescriptionAnalyzer",
+      "route": "/prescription-scanner",
+      "elements": [
+        "Drag-and-drop / Camera capture upload zone with simulated OCR bounding box visualization",
+        "Extracted medicine cards with dosage, timing (before/after meals), duration, and AI confidence indicator (e.g. 96% match)",
+        "Jan Aushadhi Price Comparison Calculator: Brand Price (e.g. ₹180) vs Generic Jan Aushadhi Price (₹28) - calculated savings",
+        "Audio instruction button ('Suno dawai kaise leni hai') in user's mother tongue"
+      ]
+    },
+    {
+      "name": "SchemeFinder",
+      "route": "/schemes",
+      "elements": [
+        "Instant eligibility checker based on state, ration card type (BPL/APL), age, and family income",
+        "Interactive scheme cards: Ayushman Bharat (₹5 Lakh cover), PM National Dialysis Programme, Janani Suraksha Yojana, Mukhyamantri Amrutum",
+        "Required documents checklist and step-by-step application guidance with nearest Common Service Centre (CSC) locator"
+      ]
+    },
+    {
+      "name": "AdminAnalytics",
+      "route": "/admin",
+      "elements": [
+        "High-density operational telemetry: Total voice queries, Language distribution (Hindi 58%, Tamil 14%, Telugu 12%, etc.), Triage urgency distribution (Red/Orange/Green), Average audio query duration",
+        "Recharts visual graphs with dark theme styling and custom tooltips",
+        "Real-time incoming symptom alerts map across Indian districts for early epidemic / outbreak surveillance"
+      ]
+    }
+  ],
+  "accessibility_and_elderly_ux": {
+    "font_size_toggle": "Provide instant text size scaler (Standard / Large / Extra Large) in header/settings",
+    "voice_first_navigation": "Every primary action has an accompanying speaker icon to read out aloud in regional language",
+    "high_contrast_borders": "1px crisp borders using rgba(53, 214, 232, 0.2) to clearly demarcate card boundaries in dark mode",
+    "data_test_id_strategy": "Mandatory data-testid on every interactive element (e.g., 'voice-mic-button', 'language-select-dropdown', 'emergency-call-112-button', 'symptom-submit-button')"
+  },
+  "instructions_to_main_agent": [
+    "Install needed icon libraries '@heroicons/react' or use 'lucide-react' which is pre-installed. Do NOT install conflicting packages.",
+    "Use Framer Motion for the animated AI voice orb, acoustic waveform equalizer bars, and smooth triage transitions.",
+    "Create a unified AppState / context storing current active language (Hindi default with English fallback), active speech state (idle, listening, processing, speaking), speech transcripts, and saved medications/prescriptions.",
+    "Ensure dark mode is locked as the primary default with deep obsidian backgrounds (#080B12) and zero generic bright white backgrounds.",
+    "Do NOT use pure transparent backgrounds for dropdowns, tooltips, or modals. Use elevated solid navy surfaces (#141C2B) with backdrop blur and 1px crisp borders.",
+    "Include realistic mock data tailored for Indian Tier-2/3 context (Paracetamol, Metformin, Amlodipine, Ayushman Bharat card numbers, PHC/CHC addresses, local dialect voice prompts).",
+    "Ensure mobile responsiveness down to 360px viewport with ergonomic thumb-friendly bottom bar on mobile screens and desktop sidebar navigation."
+  ]
+}
